@@ -46,6 +46,22 @@ ReferenceOrbit = ...
     omega);
 
 %% ==========================================================
+% Validation Level A - Compatibility
+%% ==========================================================
+
+LevelA = ...
+    ValidationLevelA_Compatibility( ...
+    ReferenceOrbit);
+
+%% ==========================================================
+% Validation Level B - Repeat Cycle
+%% ==========================================================
+
+LevelB = ...
+    ValidationLevelB_RepeatCycle( ...
+    ReferenceOrbit);
+
+%% ==========================================================
 % Flower Construction
 %% ==========================================================
 
